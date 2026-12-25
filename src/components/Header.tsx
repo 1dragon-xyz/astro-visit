@@ -39,11 +39,46 @@ export const Header: React.FC<HeaderProps> = ({ onOpenReservation, activeSection
         <div className="h-20 max-w-[1440px] mx-auto px-5 md:px-8 lg:px-16 flex items-center justify-between gap-6">
           {/* Brand Logo & Wordmark */}
           <a href="#" className="flex items-center gap-3.5 group">
-            <img
-              alt="Nocturne Sanctuary Celestial Logo"
-              className="h-9 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
-              src="https://lh3.googleusercontent.com/aida/AEtjO1UESyHJ0iMycYNqYoKqXx0j1PWmW2XzgFKczTfXojZgX4wi0482B2a-DKBBDD6pgT4VuwF6ErSxPIHMuqK8cUVS2SLyzYlnTupLrYGlxJvEOyuAzeMPXzOALlwo7uUZNtgaot877eIKdI6ktaPYUa64aOGWlhv0uRXFlZGmRa0HdkYXCyzWrIQfxnvbpgdcLcrtqc9xl8JlI0XInVQrOVbEjwGElIeRtnCjEiqBh6zkn3-iV9GR_tEdz_U"
-            />
+            <svg
+              role="img"
+              aria-label="Nocturne Sanctuary Celestial Logo"
+              viewBox="0 0 40 40"
+              className="h-9 w-9 shrink-0 transition-transform duration-300 motion-reduce:transition-none group-hover:scale-105"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect
+                x="1"
+                y="1"
+                width="38"
+                height="38"
+                rx="10"
+                fill="#181b25"
+                stroke="#f4d06f"
+                strokeOpacity="0.35"
+                strokeWidth="1.25"
+              />
+              <path
+                d="M9 28.5 C9 19.5 14 14 20 14 C26 14 31 19.5 31 28.5"
+                stroke="#ffeecb"
+                strokeWidth="1.75"
+                strokeLinecap="round"
+              />
+              <path
+                d="M7.5 28.5 H32.5"
+                stroke="#f4d06f"
+                strokeOpacity="0.6"
+                strokeWidth="1.25"
+                strokeLinecap="round"
+              />
+              <path
+                d="M20 14 V28.5"
+                stroke="#ffeecb"
+                strokeOpacity="0.35"
+                strokeWidth="1.1"
+              />
+              <circle cx="20" cy="9.5" r="2.2" fill="#5dd9d9" />
+            </svg>
             <div className="flex flex-col">
               <span className="font-serif-display text-2xl tracking-tight text-[#ffeecb] leading-none">
                 Nocturne
