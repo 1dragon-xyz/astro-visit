@@ -42,12 +42,12 @@ export const Hero: React.FC<HeroProps> = ({ onExploreDomes, onViewCalendar }) =>
         />
 
         {/* Cosmic Vignette and Depth Gradients */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0f131c] via-[#0f131c]/50 to-[#0a0e17]/85" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_35%,transparent_0%,rgba(15,19,28,0.4)_50%,rgba(15,19,28,0.92)_100%)]" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0f131c] via-[#0f131c]/40 to-[#0a0e17]/45" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,transparent_0%,rgba(15,19,28,0.28)_55%,rgba(15,19,28,0.78)_100%)]" />
       </div>
 
       {/* Hero Content Container */}
-      <div className="relative z-10 max-w-[1440px] mx-auto px-5 md:px-8 lg:px-16 pt-32 md:pt-40 pb-12 flex flex-col justify-end min-h-[96vh]">
+      <div className="relative z-10 max-w-[1440px] mx-auto px-5 md:px-8 lg:px-16 pt-28 md:pt-32 pb-12 flex flex-col justify-center min-h-[min(840px,90svh)]">
         {/* Micro-Badge Header */}
         <div className="inline-flex items-center gap-2 self-start px-3.5 py-1.5 rounded-full bg-[#181b25]/85 backdrop-blur-xl border border-[#5dd9d9]/30 shadow-[0_0_20px_rgba(93,217,217,0.18)] mb-6">
           <span className="inline-block w-2 h-2 rounded-full bg-[#5dd9d9] animate-ping" />
